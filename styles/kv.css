@@ -1,0 +1,94 @@
+.inter-font{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+/* shared styles */
+.button-primary{
+    background-color: #469165;
+    border-radius: 4px;
+}
+
+/* nav-bar styles */
+.nav-list{
+    list-style: none ;
+    font-size: 16px;
+    gap: 32px;
+    display: flex;
+    font-weight: 500;
+}
+.nav-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 120px;
+}
+nav img{
+    width: 139px;
+    height: 60px;
+}
+nav a button{
+    width: 164px;
+    height: 44px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    border: none;
+}
+/* Banner styles */
+.banner {
+    min-height: 100vh;   /* full screen height */
+    background-image: url('../assets/hero-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.white-button{
+    border-radius: 1000px;
+    font-size: 16px;
+    color: #469165;
+    width: 229px;
+    height: 35px;
+    border: none;
+}
+.banner h1{
+    margin: 0;
+}
+.white-heading{
+    font-size: 76px;
+    color: white;
+    margin: 0;
+}
+.green-heading{
+    font-size: 76px;
+    color: #30B868;
+}
+.banner p{
+    color: white;
+    font-size: 18px;
+    font-weight: 500
+   
+}
+
+.banner a button{
+    background-color: #30B868;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    width: 251px;
+    height: 52px;
+    border-radius: 4px;
+    border: none;
+    margin-top: 32px;
+    margin-right: 16px;
+}
+
