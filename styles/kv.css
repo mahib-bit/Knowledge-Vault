@@ -8,6 +8,11 @@
 
 
 /* shared styles */
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
 .button-primary{
     background-color: #469165;
     border-radius: 4px;
@@ -51,6 +56,7 @@ nav a button{
     align-items: center;
     justify-content: center;
     text-align: center;
+    margin-bottom: 60px;
 }
 .white-button{
     border-radius: 1000px;
@@ -138,6 +144,7 @@ nav a button{
 .the-solution h5{
     font-size: 16px;
     color: rgba(70, 145, 101, 1);
+    margin-bottom: 20px;
 }
 .the-solution h2{
     width: 700px;
@@ -145,12 +152,14 @@ nav a button{
     font-weight: bold;
     font-size: 48px;
     color: rgba(0, 25, 49, 1);
+    margin-bottom: 40px;
 }
 .the-solution p{
     font-size: 16px;
     font-weight: 400;
     line-height: 2.0;
     color: rgba(98, 115, 130, 1);
+    margin-bottom: 40px;
 }
 .the-solution ul{
     padding: 0;
